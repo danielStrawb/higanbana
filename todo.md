@@ -9,12 +9,12 @@ Project Description
 
 ### In Progress
 
-- [ ] Day 1 game's translation  
-- [ ] adapt renpy to nscripter's look. (add functions.rpy/effects.rpy)  
 
 ### Done ✓
 
-- [x] upscale day 1 sprites  
+- [x] Day 1 game's translation  
+- [x] Adapt RenpPy to NScripter's look. (add functions.rpy/effects.rpy)  
+- [x] Upscale day 1 sprites  
 - [x] Day 1 game's assets  
 - [x] Initialize game repository  
 
