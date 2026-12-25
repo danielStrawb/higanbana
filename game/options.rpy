@@ -48,7 +48,7 @@ define build.name = "HiganbanaPlus"
 
 define config.has_sound = True
 define config.has_music = True
-define config.has_voice = True
+define config.has_voice = False
 
 
 ## To allow the user to play a test sound on the sound or voice channel,
@@ -62,7 +62,7 @@ define config.has_voice = True
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-# define config.main_menu_music = "main-menu-theme.ogg"
+define config.main_menu_music = "audio/music/snow3.ogg"
 
 
 ## Transitions #################################################################
@@ -94,7 +94,7 @@ define config.end_game_transition = None
 
 ## A variable to set the transition used when the game starts does not exist.
 ## Instead, use a with statement after showing the initial scene.
-
+define config.end_splash_transition = Fade(1.0, 0.0, 1.0)
 
 ## Window management ###########################################################
 ##
