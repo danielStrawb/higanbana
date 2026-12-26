@@ -26,4 +26,5 @@
 /strings.json
 
 # vscode
-/*.code-workplace
+.vscode
+workplace.code-workspace

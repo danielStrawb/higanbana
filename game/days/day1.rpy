@@ -1,4 +1,4 @@
-define var_4 = 0
+define var_4 = 0 # did Shota done homehowk on day1?
 define var_5 = 0
 
 label day1:
@@ -6,7 +6,7 @@ label day1:
     pause 2.5                                   # wait 2500
     scene bg higanbana4 with effect_10          # bg "image\higanbana4.jpg",10
 
-    show day 1st at soft_right with effect_6    # lsp 0,":c;day\1st.jpg",250,370
+    show day 1st at right with effect_6     # lsp 0,":c;day\1st.jpg",250,370
                                                 # print 6
 
     pause 2.0                                   # delay 2000

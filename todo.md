@@ -6,8 +6,14 @@ Project Description
 
 ### Todo
 
+- [ ] Create testing room with all the sprites and sounds
 
 ### In Progress
+- [ ] Day 2  
+    - [x] Convert .nsa script to day2.rpy
+    - [x] Add day2 media assets (bg, sprites, sounds) 
+    - [ ] Add jp translation
+    - [ ] Transalte day 2 to ru  
 
 
 ### Done ✓

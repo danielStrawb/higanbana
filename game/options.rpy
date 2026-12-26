@@ -64,6 +64,11 @@ define config.has_voice = False
 
 define config.main_menu_music = "audio/music/snow3.ogg"
 
+## Persistent variables ########################################################
+##
+default persistent.sprite_hq = False
+default persistent.gallery_209 = 0
+
 
 ## Transitions #################################################################
 ##
