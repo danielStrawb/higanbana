@@ -181,7 +181,7 @@ label day3:
         # <Souta>
         souta "... damn it, NOW I'M GETTING MAD."
         # <Souta>
-        souta "Sorry, but I happen to be in the top 2 nationwide, thank you very much."
+        souta "Sorry, but I happen to be in the top 20 nationwide, thank you very much."
         show sakura 18 at center with effect_8
 
         # <Sakura>

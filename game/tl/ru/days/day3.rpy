@@ -4,559 +4,578 @@
 translate ru ramen_14ccd48f:
 
     # souta "Sure, ramen, why not?"
-    souta ""
+    souta "А было бы неплохо сделать рамен ..."
 
 # game/days/day3.rpy:8
 translate ru ramen_4820699b:
 
     # "I pick up a cup ramen from what looks like a veritable mountain of the stuff, open it up, pour some boiling water in it, and head back to my room."
-    ""
+    "Я взял первую попавшуюся мне пачку лапши с полки, залил кипятком и отправился обратно к себе в комнату."
 
 # game/days/day3.rpy:14
 translate ru tyuuka_0cec4bc8:
 
     # "I get out a package of instant stirfry, prepare it, and get ready to chow down."
-    ""
+    "Спустя некоторое время, я почувствовал что мой рамен уже готов."
 
 # game/days/day3.rpy:20
 translate ru tyuuka_c9f4e8eb:
 
     # "I take a few bites of the stuff."
-    ""
+    "... ... ..."
+    "... ..."
+    "..."
 
 # game/days/day3.rpy:22
 translate ru tyuuka_42f09cd0:
 
     # souta "Hey, this tastes pretty good, actually!"
-    souta ""
+    souta "Ого! А этот рамен действительно хорош!"
 
 # game/days/day3.rpy:24
 translate ru tyuuka_4963470e:
 
     # souta "I think I'll buy some of this stuff when I get back to Tokyo ..."
-    souta ""
+    souta "Когда вернусь в Токио, мне стоило бы поискать, вдруг у нас тоже продают лапшу этой фирмы."
 
 # game/days/day3.rpy:25
 translate ru tyuuka_7ca1978b:
 
     # "The stirfry's all gone a few seconds later. Man, that hit the spot."
-    ""
+    "Всего несколько секунд спустя миска была пустой. Как же она хороша..."
 
 # game/days/day3.rpy:26
 translate ru tyuuka_bf23d210:
 
     # "Now that lunch is over, I find myself staring out the window."
-    ""
+    "И вот, перекусив я решил взглянуть в окно."
 
 # game/days/day3.rpy:30
 translate ru tyuuka_0f8d43a0:
 
     # "... man, it looks nice out there."
-    ""
+    "... Как же хорошо на улице."
 
 # game/days/day3.rpy:47
 translate ru sotonideru_f4c409d2:
 
     # "It's just too good a day to be wasting inside. Okay, time to head out to the courtyard."
-    ""
+    "Было бы сущим кошмаром просто просидеть целый день в своей комнате, возможно мне стоит немного прогуляться..."
 
 # game/days/day3.rpy:57
 translate ru heyamodori_97f3220a:
 
     # "Yeah, I'll admit it's tempting, but I've got bigger fish to fry. Gotta head back and keep studying."
-    ""
+    "Конечно, на улице хорошо, и очень заманчиво просто првоести целый день и бездельничать."
+    "Но и в то же время моя домашка сама себя не сделает..."
 
 # game/days/day3.rpy:71
 translate ru otukaremitaidane_4649232c:
 
     # souta "Man, I'm tired ... but hey, I'm through with Math II!"
-    souta ""
+    souta "Чёрт... Как же я устал..."
+    souta "И всё же, мои страдания прошли не даром - второй том задач по Математике ПОЛНОСТЬЮ РЕШЁН."
 
 # game/days/day3.rpy:73
 translate ru otukaremitaidane_24279d74:
 
     # unknown "Sounds like you've been working hard, huh kid?"
-    unknown ""
+    unknown "Ура, должно быть это было нелегко?"
 
 # game/days/day3.rpy:75
 translate ru otukaremitaidane_bab7be53:
 
     # souta "...!"
-    souta ""
+    souta "...!"
 
 # game/days/day3.rpy:80
 translate ru otukaremitaidane_5e1bcb19:
 
     # "I whirl to face this sudden intrusion ..."
-    ""
+    "Я резко обернулся, и тут я увидел её..."
 
 # game/days/day3.rpy:81
 translate ru otukaremitaidane_118a9c49:
 
     # "... only to find a certain girl with shoulder-length brown hair smiling at me."
-    ""
+    "... уже знакомое мне выражение лица красноволосой девчёнки."
 
 # game/days/day3.rpy:83
 translate ru otukaremitaidane_e8aa78ea:
 
     # souta "S-Sakura?! Um, what the heck are you doing in my room?"
-    souta ""
+    souta "С-Сакура!? Что ты здесь забыла?"
 
 # game/days/day3.rpy:86
 translate ru otukaremitaidane_11fb5958:
 
     # sakura "Mwahaha! What a surprise, huh?"
-    sakura ""
+    sakura "Вхвхвхвхвх, не ожил меня здесь увидеть!?"
 
 # game/days/day3.rpy:88
 translate ru otukaremitaidane_f788a823:
 
     # sakura "I asked Dr. Kugayama where you were and he told me, so ... voila!"
-    sakura ""
+    sakura "Я узнала у твоего дедушки где ты живёшь, он сказал мне, и вот ... я здесь, решила тебя навестить!"
 
 # game/days/day3.rpy:90
 translate ru otukaremitaidane_8e6115f3:
 
     # souta "THAT DOESN'T ANSWER MY QUESTION."
-    souta ""
+    souta "ЭТО НЕ ЗНАЧИТ ЧТО ТЫ МОЖЕШЬ БЕЗ СТУКА ВТОРГАТЬСЯ КО МНЕ."
 
 # game/days/day3.rpy:92
 translate ru otukaremitaidane_1a162d69:
 
     # souta "... or let me guess. You've come to mess with my studies, haven't you?"
-    souta ""
+    souta "И к твоему сведенью, ты мне мешаешь учиться!"
 
 # game/days/day3.rpy:94
 translate ru otukaremitaidane_5fd639ac:
 
     # sakura "Oh, come on, don't tell me you've forgotten already? I came to HELP you, silly!"
-    sakura ""
+    sakura "Ой, да ладно тебе!"
+    sakura "Ты что, уже не помнишь? Я ведь хотела тебе помочь, дурашка!"
 
 # game/days/day3.rpy:113
 translate ru yes_135f4e7f:
 
     # souta "Oh yeah, that's right, you did say something like that yesterday ..."
-    souta ""
+    souta "Ой, точно... Ты говорила что-то такое вчера"
 
 # game/days/day3.rpy:121
 translate ru no_821d180d:
 
     # souta "Wait, really? I don't remember agreeing to anything like that ..."
-    souta ""
+    souta "Да? Подожди... Я что-то такого не припоминаю..."
 
 # game/days/day3.rpy:124
 translate ru no_3da47878:
 
     # sakura "HEY! Cut that out! You DID agree to let me help you, and you know it!"
-    sakura ""
+    sakura "ЭЙ! Ты чего?!"
+    sakura "Уже забыл как вчера в слезах просил что-бы я помогла бедному мальчику с его домашкой?"
 
 # game/days/day3.rpy:126
 translate ru no_4e7fcfe6:
 
     # souta "Yeah, I know, sorry, sorry."
-    souta ""
+    souta "ЭЙ! ЭТО БЫЛО СОВСЕМ НЕ ТАК!"
+    souta "И всё же... Да, мне бы не помешала помощь..."
 
 # game/days/day3.rpy:134
 translate ru koreyatte_959980ac:
 
     # souta "Anyway, here, give this a shot."
-    souta ""
+    souta "Пожалуйста, подойди сюда..."
+    souta "Посмотри... Может быть у тебя получится?"
 
 # game/days/day3.rpy:135
 translate ru koreyatte_3778d626:
 
     # "I pick up my Math III workbook from my desk and give it to her."
-    ""
+    "Я взял с полки третий том Математики и протянул ей в руки."
 
 # game/days/day3.rpy:139
 translate ru koreyatte_07630947:
 
     # sakura "... math, huh ..."
-    sakura ""
+    sakura "... Математика?"
 
 # game/days/day3.rpy:141
 translate ru koreyatte_769b68a5:
 
     # sakura "Well, I'm not that good at it, but ..."
-    sakura ""
+    sakura "Что-ж, не сказать что я прямо эксперт в ней, но ... помогу чем смогу ..."
 
 # game/days/day3.rpy:143
 translate ru koreyatte_7178e50e:
 
     # sakura "Let's have a look ..."
-    sakura ""
+    sakura "Давай посмотрим ..."
 
 # game/days/day3.rpy:144
 translate ru koreyatte_b5184a87:
 
     # "And then she bravely cracks the book open and starts doing battle with the problem sets therein."
-    ""
+    "Со смелым вырежением лица она перевернула первую страницу книги."
+    "Так и началась легенда о героической борьбе Сакуры и Математики."
 
 # game/days/day3.rpy:145
 translate ru koreyatte_607362cf:
 
     # "At first, I try to pay no heed, but eventually curiosity wins over and I start stealing glances at her as I pretend to study."
-    ""
+    "Я просто продолжил заниматься своими делами, особо не обращая на неё внимания, но..."
+    "Спустя какое-то время интерес взял своё."
+    "Пока я делал вид что учусь, время от времени я поглядывал на неё."
 
 # game/days/day3.rpy:147
 translate ru koreyatte_2bdf7ada:
 
     # souta "(... and so our heroine sets forth to vanquish the evil of integral calculus ...)"
-    souta ""
+    souta "(... Её взгляд в книгу был настолько глубоким, что она слегка могла бы пробить в ней дыру ...)"
 
 # game/days/day3.rpy:151
 translate ru koreyatte_0e95ef82:
 
     # sakura "Hmmm ..."
-    sakura ""
+    sakura "Ага ..."
 
 # game/days/day3.rpy:153
 translate ru koreyatte_1dabb51f:
 
     # souta "(Sir, our heroine has not yet begun to fight!)"
-    souta ""
+    souta "(Похоже, что-то пошло не по плану...)"
 
 # game/days/day3.rpy:157
 translate ru koreyatte_ed1093c7:
 
     # sakura "Um ... uh ... ummmmm ..."
-    sakura ""
+    sakura "Ам... ага... ага..."
 
 # game/days/day3.rpy:159
 translate ru koreyatte_31d2645c:
 
     # souta "(Our heroine is charging up her rage gauge!)"
-    souta ""
+    souta "(Кажется, что от её уверенного вида не осталось ничего, а уверенность преешла в чистейшее раздражение)"
 
 # game/days/day3.rpy:161
 translate ru koreyatte_165306ec:
 
     # sakura "..."
-    sakura ""
+    sakura "..."
 
 # game/days/day3.rpy:165
 translate ru koreyatte_c1043038:
 
     # sakura "AAAAARRRRRGHHHH!!!"
-    sakura ""
+    sakura "ААААААААААААА!!!"
 
 # game/days/day3.rpy:167
 translate ru koreyatte_044159ca:
 
     # souta "(Math wins. FATALITY.)"
-    souta ""
+    souta "(1:0 в пользу Математики)"
+    "Всего одна книга оставила её ни с чем в этой интеллектуально битве."
 
 # game/days/day3.rpy:172
 translate ru koreyatte_00cea976:
 
     # sakura "Oh my God, what in the world are you studying?! This stuff is WAY hard!"
-    sakura ""
+    sakura "Вот скажи мне, где это вообще в жизни может пригодиться?! Чему вас только учат?"
 
 # game/days/day3.rpy:174
 translate ru koreyatte_b8eaeeb6:
 
     # sakura "Wait, um ... is it, uh ... possible that you might actually be, uh, really smart?"
-    sakura ""
+    sakura "А знаешь... теперь мне кажется что ты реально немного даже умный, если умеешь решать всё это..."
 
 # game/days/day3.rpy:176
 translate ru koreyatte_096ddfbe:
 
     # souta "And by 'possible', I take that to mean that you thought I was a TOTAL RETARD?"
-    souta ""
+    souta "'НЕМНОГО ДАЖЕ'!? То есть до этого ты считала меня умственно отсталым?"
 
 # game/days/day3.rpy:180
 translate ru koreyatte_3cf3f214:
 
     # sakura "You got it!"
-    sakura ""
+    sakura "Ну типа!"
 
 # game/days/day3.rpy:182
 translate ru koreyatte_117eb8a7:
 
     # souta "... damn it, NOW I'M GETTING MAD."
-    souta ""
+    souta "Знаешь, лучше бы уж ты промолчала, чем давала такие комплименты..."
 
 # game/days/day3.rpy:184
 translate ru koreyatte_611fecee:
 
     # souta "Sorry, but I happen to be in the top 2 nationwide, thank you very much."
-    souta ""
+    souta "И к твоему сведенью, я вообще-то я занял двадцатое место на последнем экзамене по всему Токио!"
 
 # game/days/day3.rpy:188
 translate ru koreyatte_a3930228:
 
     # sakura "NO WAY! I don't believe it!"
-    sakura ""
+    sakura "Быть такого не может! Не шутишь?"
 
 # game/days/day3.rpy:193
 translate ru koreyatte_525d81e9:
 
     # sakura "Ah, yes, a doctor's grandson you are. Surprising that you've inherited some brains it is not!"
-    sakura ""
+    sakura "Ах, да! ТЫ же внук нашего глав. врача!"
+    sakura "Получается, ты унаследовал часть интеллекта от своего дедушки?"
 
 # game/days/day3.rpy:195
 translate ru koreyatte_7c2bde7d:
 
     # souta "AND STOP TALKING LIKE YODA!"
-    souta ""
+    souta "Не говори так..."
 
 # game/days/day3.rpy:200
 translate ru koreyatte_bf509ac5:
 
     # sakura "So tell me, what're you going to be majoring in in college?"
-    sakura ""
+    sakura "И всё же... А ты уже решил куда будешь поступать?"
 
 # game/days/day3.rpy:202
 translate ru koreyatte_060b0290:
 
     # souta "Oh, premed, at least for now."
-    souta ""
+    souta "Я бы хотел попробовать поступить на врача."
 
 # game/days/day3.rpy:206
 translate ru koreyatte_c202f8be:
 
     # sakura "Ugh! Get OFF it!"
-    sakura ""
+    sakura "Смешно!"
 
 # game/days/day3.rpy:208
 translate ru koreyatte_a26c5f48:
 
     # sakura "Don't tell me you're one of those smart guys who just says 'maybe premed' because he doesn't really know what he wants to do?"
-    sakura ""
+    sakura "По тебе совсем не видно что ты бы действительно хотел посвятить этому свою жизнь."
 
 # game/days/day3.rpy:210
 translate ru koreyatte_3ad3d8d0:
 
     # souta "Um, no, I really DO want to be a doctor."
-    souta ""
+    souta "Нет, я и вправду хочу попробовать, просто ещё не уверен."
 
 # game/days/day3.rpy:214
 translate ru koreyatte_93410921:
 
     # sakura "Heh, well, it's no wonder you can solve tough math problems like this, then, I guess."
-    sakura ""
+    sakura "Хотя вот знаешь... посомтрев какие уравнения ты умеешь решать..."
 
 # game/days/day3.rpy:218
 translate ru koreyatte_018cadf7:
 
     # sakura "Now you're making me feel really stupid ..."
-    sakura ""
+    sakura "Я что-то даже засомневалась что у меня есть хоть что-то в голове..."
 
 # game/days/day3.rpy:220
 translate ru koreyatte_6a626ecd:
 
     # souta "... but aren't you?"
-    souta ""
+    souta "Ты чего? Не говори так!"
 
 # game/days/day3.rpy:224
 translate ru koreyatte_39a5d4ae:
 
     # sakura "You're just trying to bait me now, aren't you?"
-    sakura ""
+    sakura "Ладно... забудем об этом."
 
 # game/days/day3.rpy:226
 translate ru koreyatte_f7da974f:
 
     # souta "Whatever do you mean?"
-    souta ""
+    pass
 
 # game/days/day3.rpy:228
 translate ru koreyatte_ea3cbdf5:
 
     # souta "I just said what I really felt, that's all."
-    souta ""
+    pass
 
 # game/days/day3.rpy:230
 translate ru koreyatte_936edbf8:
 
     # sakura "Oh, wow, you REALLY resent the fact that I thought you were an idiot, huh ..."
-    sakura ""
+    sakura "..."
 
 # game/days/day3.rpy:234
 translate ru koreyatte_d8bdc71a:
 
     # sakura "Oh, wow! You've got a Home Ec book!"
-    sakura ""
+    sakura "Ого!"
+    sakura "У вас даже преподают домашнее хозяйство?"
 
 # game/days/day3.rpy:235
 translate ru koreyatte_02c61d3e:
 
     # "And Sakura fishes out Marthazilla's Marvelous Masterpiece from my nauseating mountain of workbooks."
-    ""
+    "И вот, её уже не оторвать от книг нашей импортозамешённой Марты Стьюарт и её высокого слога."
 
 # game/days/day3.rpy:239
 translate ru koreyatte_262ea90b:
 
     # sakura "Hmm, hard to remember that nowadays, they make boys take Home Ec too ..."
-    sakura ""
+    sakura "Когда я училась в школе, домоводство было только у девочек, а сейчас его и мальчикам преподают?"
 
 # game/days/day3.rpy:243
 translate ru koreyatte_56c1dfb2:
 
     # sakura "Whoa! Chicken stew! I love this stuff!"
-    sakura ""
+    sakura "О, да это же куриное рагу!"
 
 # game/days/day3.rpy:247
 translate ru koreyatte_8a9bf228:
 
     # sakura "Oh my God, I've never seen such an elaborate recipe for it!"
-    sakura ""
+    sakura "Какой-то необычный у него рецепт, нужно бы и мне записать его."
 
 # game/days/day3.rpy:249
 translate ru koreyatte_efc758b3:
 
     # sakura "Man this is great! I need to get myself a copy of this for myself ..."
-    sakura ""
+    sakura "Дашь мне как-нибудь переписать пару рецептов себе?"
 
 # game/days/day3.rpy:251
 translate ru koreyatte_ef030d27:
 
     # souta "You can photocopy the whole thing if you want."
-    souta ""
+    souta "Если хочешь, можешь хоть перепечатать всю книгу на принтере, мне то что..."
 
 # game/days/day3.rpy:255
 translate ru koreyatte_ba6badd4:
 
     # sakura "No kidding? Woohoo! I'll do that afterwards, then."
-    sakura ""
+    sakura "Правда!? Блин, спасибо! Я сделю это попозже!"
 
 # game/days/day3.rpy:257
 translate ru koreyatte_a4d1374b:
 
     # souta "Why don't you save me a lot of trouble and go do it right now?"
-    souta ""
+    souta "Да можешь хоть сейчас."
 
 # game/days/day3.rpy:261
 translate ru koreyatte_2cf98f74:
 
     # sakura "Hey, why're you grumbling as if I'm in the way?"
-    sakura ""
+    sakura "Эй, ты так это сказал как будто ты хочешь избавиться от меня!"
 
 # game/days/day3.rpy:263
 translate ru koreyatte_3f925fc8:
 
     # souta "Because you ARE in the way, and I've got this TON of homework still to finish, obviously!"
-    souta ""
+    souta "А ты не видишь?! Мне вон столько всего задали, а ты только ходишь и мешаешься тут!"
 
 # game/days/day3.rpy:267
 translate ru koreyatte_498e39e9:
 
     # "I smack my pile of workbooks in frustration."
-    ""
+    "Я указал ей, направив свою руку в направлении огромной стопки книг."
 
 # game/days/day3.rpy:271
 translate ru koreyatte_66d12089:
 
     # sakura "WHAT?! Ahahahahahaha! How come you've got so much?!"
-    sakura ""
+    sakura "Ахахах! Да, и вправду большая куча!"
+    sakura "Как вообще можно задавать столько много?"
 
 # game/days/day3.rpy:273
 translate ru koreyatte_35448aa9:
 
     # sakura "You really ARE an idiot!"
-    sakura ""
+    sakura "Похоже, ты и вправду дурачок!"
 
 # game/days/day3.rpy:275
 translate ru koreyatte_564e3155:
 
     # souta "Sure, whatever! And you're really not helping me here, so just get out, get out!"
-    souta ""
+    souta "Ну и ладно! Ты всё ранво никак не помогаешь мне, а только путаешься под ногами. Уходи!"
 
 # game/days/day3.rpy:276
 translate ru koreyatte_08c679c6:
 
     # "I brush her off with a rough motion of the hands."
-    ""
+    "Грубым и резуим движением руки я указал напрвленеи к дверь."
 
 # game/days/day3.rpy:280
 translate ru koreyatte_e1472829:
 
     # sakura "Hmmmmmm ..."
-    sakura ""
+    sakura "Ага ..."
 
 # game/days/day3.rpy:281
 translate ru koreyatte_c5901476:
 
     # "Oh, great. NOW what harebrained scheme has she thought up?"
-    ""
+    "Непонятно с чего, её выражение лица резко сменилось злобной ухмылкой."
 
 # game/days/day3.rpy:286
 translate ru koreyatte_af640362:
 
     # sakura "Ahahahaha, are you SURE you want me to leave?"
-    sakura ""
+    sakura "Ну что-ж, пойду ка я наверное, реально засиделась тут!"
 
 # game/days/day3.rpy:288
 translate ru koreyatte_16350267:
 
     # souta "What the hell, man!"
-    souta ""
+    souta "Что!? Ещё секунду назад она совсем не хотела уходить, и тут так резко..."
 
 # game/days/day3.rpy:290
 translate ru koreyatte_7073ff11:
 
     # sakura "Or ... do you need help ... with Home Ec?"
-    sakura ""
+    sakura "Да и знаешь, я думаю ты умный мальчик, навернео тебе это домашнее хозяйство не составит особого труда."
+    sakura "Ну всё, пока-пока!"
 
 # game/days/day3.rpy:292
 translate ru koreyatte_bab7be53:
 
     # souta "...!"
-    souta ""
+    souta "...!"
 
 # game/days/day3.rpy:293
 translate ru koreyatte_a7894d87:
 
     # "DAMN IT, SHE'S FOUND MY WEAK POINT AND HIT IT FOR MASSIVE DAMAGE."
-    ""
+    "ТАК ВОТ ОНО ЧТО!"
+    "Похоже она нашла моё слабое место..."
 
 # game/days/day3.rpy:297
 translate ru koreyatte_63dfada1:
 
     # sakura "Mwahahahahaha! What will you do NOW, huh kid?"
-    sakura ""
+    sakura "Пу-пу-пу... Ну как Сота, что ты будешь делать теперь?"
 
 # game/days/day3.rpy:298
 translate ru koreyatte_d6f7a4b8:
 
     # "... am I just imagining it, or is that laughter of hers downright DEMONIC?"
-    ""
+    "... В какой-то момент, её смех из вполне себе милолго превратился в демонический..."
 
 # game/days/day3.rpy:299
 translate ru koreyatte_c7dc53ef:
 
     # "Goddamn it ... the little she-demon's got me cornered ..."
-    ""
+    "Что может быть ещё хуже этого?"
+    "У меня прост онет другого выбора, тем более когда такой надоедливый челове как она прознала о моём слабом месте..."
 
 # game/days/day3.rpy:301
 translate ru koreyatte_7962694e:
 
     # sakura "What'll it be, eh?"
-    sakura ""
+    sakura "Ну, как будем этот вопрос решать, а?"
 
 # game/days/day3.rpy:303
 translate ru koreyatte_fa1caf41:
 
     # souta "(Damn it ... I feel like throwing up right now ...)"
-    souta ""
+    souta "(Что-ж, похоже отчаянные времена требуют отчаянных решений)"
+    "Мне прийдётся согласится на её помощ."
 
 # game/days/day3.rpy:305
 translate ru koreyatte_ffe7b663:
 
     # souta "... I'd be grateful for your help, Miss Sakura."
-    souta ""
+    souta "Сакура, если это тебя не затруднит... Помоги мне, пожалуйста..."
 
 # game/days/day3.rpy:309
 translate ru koreyatte_5ee41af8:
 
     # sakura "Hahaha, yes, yes, teach you I shall!"
-    sakura ""
+    sakura "Ахахахха! Вот-вот! Побуду я твоей личной учительницей на пару дней!"
 
 # game/days/day3.rpy:311
 translate ru koreyatte_9aba6160:
 
     # souta "(Argh! Am I just going to give this one up without a fight?!)"
-    souta ""
+    souta "(А, что?! Я думал мне прийдётся вставать на колени перед ней, а и извинятсья не пришлось!)"
 
 # game/days/day3.rpy:329
 translate ru sunao_8715ff3d:

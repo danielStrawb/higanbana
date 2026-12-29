@@ -4,8 +4,7 @@
 translate jp ramen_14ccd48f:
 
     # souta "Sure, ramen, why not?"
-    
-    # А было бы неплохо сделать рамен ...
+
     # Well, ramen is fine...
     souta "まあ、ラーメンでいいか・・・"
 
