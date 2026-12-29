@@ -281,9 +281,9 @@ screen preferences():
                 vbox:
                     style_prefix "radio"
                     label _("Language")
-                    textbutton _("English") action Language(None)
-                    textbutton _("Русский") action Language("ru")
-                    textbutton _("Japanese") action Language("jp")
+                    textbutton _("English (insani.org)") action Language(None)
+                    textbutton _("Русский (WE ARE THE GREAT)") action Language("ru")
+                    textbutton _("Japanese (PANDAPENGUINS)") action Language("jp")
 
                 vbox:
                         style_prefix "radio"
