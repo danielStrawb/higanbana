@@ -44,7 +44,7 @@ label start:
                 _("... and when I looked up, the sunlight\n    speared my eyes ...")
             )
         hide screen cinematic_screen
-        
+
         call screen cinematic_screen(
                 _("... and everything was hazy all around\n    me ...")
             )

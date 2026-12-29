@@ -141,7 +141,7 @@ label day2:
         # <Souta>
         souta "Fine, fine ..."
         "I drop the coins into the machine, and reach to select the drink I want, but ..."
-        play sound hit58_a noloop # dwave 0,"sound\hit58_a.wav"
+        play sound hit58_a # dwave 0,"sound\hit58_a.wav"
         # ;�΂���I�I
         # TODO: earthquake effect
         # quake 2,200
@@ -563,7 +563,7 @@ label day2:
         # <Sakura>
         sakura "Not that I really mind."
         # <Sakura>
-        sakura "See, there were a few things going on,\nand ..."
+        sakura "See, there were a few things going on, and ..."
         # <Sakura>
         sakura "... a doctor friend of mine told me about this place, so ..."
         # <Souta>
@@ -928,7 +928,7 @@ label day2:
                     jump point2
                 "... point 3.":
                     jump point3
-        if var_6 == 0 and var_7 == 0:
+        if var_6 == 0 and var_7 == 1:
             menu:
                 "... point 1.":
                     jump point1
@@ -1277,8 +1277,7 @@ label day2:
                                             # csp-1
 
         scene white with effect_2 # bg white,2
-        # TODO: loop?
-        play sound minmin # dwaveloop 0,"sound\minmin.wav"
+        play sound minmin loop
         pause 1.0 # delay 1000
 
         "Oh ... man it's bright ..."

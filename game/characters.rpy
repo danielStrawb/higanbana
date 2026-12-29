@@ -4,6 +4,8 @@ define souta = Character(name=_("Souta"), what_prefix='"', what_suffix='"', colo
 # TODO: Once more, check all the sprites for correct width
 # Sakura Ayase
 define sakura = Character(name=_("Sakura"), what_prefix='"', what_suffix='"', color="#ffffff", who_prefix="<", who_suffix=">")
+define souta_sakura = Character(name=("Souta & Sakura"), what_prefix='"', what_suffix='"', color="#ffffff", who_prefix="<", who_suffix=">")
+
 image sakura 1 = sprite_dynamic(
     "images/sprites/original/sakura1.png",
     "images/sprites/upscaled/sakura1.png",
@@ -32,6 +34,11 @@ image sakura 6 = sprite_dynamic(
 image sakura 9 = sprite_dynamic(
     "images/sprites/original/sakura9.png",
     "images/sprites/upscaled/sakura9.png",
+    target_size=(216,470)
+)
+image sakura 10 = sprite_dynamic(
+    "images/sprites/original/sakura10.png",
+    "images/sprites/upscaled/sakura10.png",
     target_size=(216,470)
 )
 image sakura 11 = sprite_dynamic(
@@ -99,28 +106,36 @@ image mirai 7 = sprite_dynamic(
     "images/sprites/upscaled/mirai7.png",
     target_size=(246,470)
 )
-image mirai 7 = sprite_dynamic(
-    "images/sprites/original/mirai8.png",
-    "images/sprites/upscaled/mirai8.png",
-    target_size=(246,470)
-)
 image mirai 8 = sprite_dynamic(
     "images/sprites/original/mirai8.png",
     "images/sprites/upscaled/mirai8.png",
     target_size=(246,470)
 )
 image mirai 9 = sprite_dynamic(
-    "images/sprites/original/mirai8.png",
-    "images/sprites/upscaled/mirai8.png",
+    "images/sprites/original/mirai9.png",
+    "images/sprites/upscaled/mirai9.png",
     target_size=(246,470)
 )
-
+image mirai 10 = sprite_dynamic(
+    "images/sprites/original/mirai10.png",
+    "images/sprites/upscaled/mirai10.png",
+    target_size=(246,470)
+)
 image mirai 11 = sprite_dynamic(
-    "images/sprites/original/mirai8.png",
-    "images/sprites/upscaled/mirai8.png",
+    "images/sprites/original/mirai11.png",
+    "images/sprites/upscaled/mirai11.png",
     target_size=(246,470)
 )
-
+image mirai 14 = sprite_dynamic(
+    "images/sprites/original/mirai14.png",
+    "images/sprites/upscaled/mirai14.png",
+    target_size=(257,470)
+)
+image mirai 16 = sprite_dynamic(
+    "images/sprites/original/mirai16.png",
+    "images/sprites/upscaled/mirai16.png",
+    target_size=(257,470)
+)
 
 # Genzaburou
 define gen = Character(name=_("Genzaburou"), what_prefix='"', what_suffix='"', color="#ffffff", who_prefix="<", who_suffix=">")
